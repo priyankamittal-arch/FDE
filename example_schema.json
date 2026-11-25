@@ -1,0 +1,8 @@
+{
+        "fields": [
+            {"name": "active", "type": "boolean", "required": True, "rules": {}}
+            {"name": "name", "type": "string", "required": True, "rules": {"non_empty": True}},
+            {"name": "age", "type": "integer", "required": True, "rules": {"min": 0, "max": 150}}
+        
+        ]
+    }
